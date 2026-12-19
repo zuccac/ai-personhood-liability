@@ -1,4 +1,4 @@
-"""Proposition 9 (deployment at given care): example with H = EUR 1m, kappa = EUR 10k, q = 1%, pi = 0.1%."""
+"""Proposition 11 (deployment at given care, Appendix A): example with H = EUR 1m, kappa = EUR 10k, q = 1%, pi = 0.1%."""
 H, k, q, pi = 1e6, 1e4, 0.01, 0.001
 pbar = q + (1 - q) * pi
 print(f"social cost per deployment            EUR {H * pbar:,.0f}")

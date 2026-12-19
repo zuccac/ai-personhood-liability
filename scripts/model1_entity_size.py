@@ -1,4 +1,4 @@
-"""Proposition 8(iii) and the Section 5 calibration of entity size: threshold f-bar,
+"""Proposition 9(iii) and the Section 5 calibration of entity size: threshold f-bar,
 optimal entity size, share of the liability shield kept, and care, with kappa = S*."""
 import numpy as np
 from model1_calibration import p0, H, k, Sstar, loss_per_unit

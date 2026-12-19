@@ -1,4 +1,4 @@
-"""Proposition 6 (second-best retention): closed form against a brute-force search."""
+"""Proposition 7 (second-best retention): closed form against a brute-force search."""
 import numpy as np
 from scipy.optimize import minimize_scalar
 

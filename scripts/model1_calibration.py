@@ -1,4 +1,4 @@
-"""Section 5 calibration (consolidated capital, Proposition 7; capital multiplier, Proposition 8(i);
+"""Section 5 calibration (consolidated capital, Proposition 8; capital multiplier, Proposition 9(i);
 cost of capital). Exact binomial calculation with Q = 1,000 units.
 Parameters: p0 = 2%, H = 1, k = 0.04."""
 import numpy as np
